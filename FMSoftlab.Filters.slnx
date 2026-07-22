@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FMSoftlab.Filters/FMSoftlab.Filters.csproj" />
+  <Project Path="FMSoftlab.Filters.Tests/FMSoftlab.Filters.Tests.csproj" />
+</Solution>
